@@ -15,6 +15,12 @@ I come from a design background (Higher Technician in Illustration and a Master'
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
+### 🏍️ Featured project
+
+**[Patacabra](https://github.com/NaRo-03/patacabra)**: dealership and workshop management system for motorcycles,
+built with Java, Spring Boot and PostgreSQL. Developed following a real team workflow:
+issues, pull requests, code review and versioned releases.
+
 **Currently learning:** Spring (Spring Certified Professional Learning Path, Broadcom Spring Academy) · ERP/CRM systems
 
 ### 🎓 Education & certifications
