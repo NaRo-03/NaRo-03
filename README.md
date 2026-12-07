@@ -1,4 +1,4 @@
-# Hi, I'm Nacho 👋
+# Hi, I'm Jose Ignacio 👋
 
 **2nd-year Multiplatform Application Development (DAM) student** based in Orihuela (Alicante, Spain), currently **looking for an internship** in software development or enterprise management systems (ERP).
 
